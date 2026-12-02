@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Spin the Surprise Wheel</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="shell center">
+      <h1>Spin the Surprise Wheel</h1>
+      <p class="subtle">Tap to spin and see what you get</p>
+
+      <div class="wheel-wrap">
+        <canvas id="wheel" width="600" height="600"></canvas>
+
+        <div class="button-row">
+          <button class="btn" id="spinBtn">Spin the wheel</button>
+          <a class="btn secondary" href="menu.html">Back</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modalBackdrop">
+    <div class="modal center">
+      <h3>The wheel landed on…</h3>
+      <p id="resultText" style="font-size:18px; font-weight:800; color:#c24a6f;"></p>
+      <div class="row">
+        <button class="btn" id="closeModalBtn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/wheel.js"></script>
+  <div class="bg-heart-layer"></div>
+</body>
+</html>

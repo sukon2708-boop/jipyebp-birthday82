@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Puzzle Game</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="shell center">
+      <h1>Puzzle Game</h1>
+      <p class="subtle">Click one piece, then click another to swap them</p>
+
+      <div class="canvas-wrap">
+        <canvas id="puzzle" width="600" height="600"></canvas>
+      </div>
+
+      <div style="margin-top:14px; display:flex; gap:10px; justify-content:center; flex-wrap:wrap;">
+        <button class="btn" id="shuffleBtn">Shuffle</button>
+        <button class="btn secondary" id="showHintBtn">Show full image</button>
+        <a class="btn secondary" href="menu.html">Back</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modalBackdrop">
+    <div class="modal center">
+      <h3>Full image (hint)</h3>
+      <img src="assets/puzzle.jpg" alt="hint" style="width:100%; border-radius:18px;" />
+      <div class="row">
+        <button class="btn" id="closeModalBtn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/jigsaw.js"></script>
+  
+</body>
+</html>
